@@ -1,0 +1,26 @@
+ENERJİSA SPARK — SOL MENÜ OKUNABİLİRLİK DÜZELTMESİ
+
+Bu paket, Streamlit uygulamasındaki beyaz/okunmayan sol menüyü düzeltir.
+
+UYGULAMA
+1. ZIP dosyasını açın.
+2. İçindeki iki dosyayı web sitesi proje klasörüne taşıyın.
+   Bu klasörde app.py veya streamlit_app.py bulunmalıdır.
+3. SOL_MENUYU_DUZELT.bat dosyasına çift tıklayın.
+4. Uygulamayı kapatıp yeniden başlatın.
+
+DÜZELTİLEN ALANLAR
+- Sol menü arka planı koyu lacivert yapılır.
+- Başlıklar, modül adları, açıklamalar ve metrikler beyaz gösterilir.
+- Aktif menü sarı renkle vurgulanır.
+- Dosya yükleme, giriş ve seçim kutularının iç yazıları koyu bırakılır.
+- app.py otomatik olarak yedeklenir.
+
+YEDEK DOSYA
+app_sol_menu_oncesi_yedek.py
+
+KOMUT SATIRINDAN
+python Enerjisa_SPARK_Sol_Menu_Duzeltme.py
+
+Uygulama dosyasının adı veya konumu farklıysa:
+python Enerjisa_SPARK_Sol_Menu_Duzeltme.py "klasor\app.py"

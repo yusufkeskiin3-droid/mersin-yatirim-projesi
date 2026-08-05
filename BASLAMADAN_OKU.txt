@@ -1,0 +1,4 @@
+ZIP'i tamamen klasöre çıkarın.
+UYGULAMAYI_BASLAT.bat dosyasına çift tıklayın.
+Eski uygulama açıksa önce Ctrl + C ile kapatın.
+Tarayıcıda eski görünüm kalırsa Ctrl + F5 yapın.
